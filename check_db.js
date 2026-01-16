@@ -1,0 +1,2 @@
+use StationeryDb
+show collections
